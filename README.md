@@ -28,7 +28,7 @@ The persistent disk keeps uploaded images and the face index across deploys. If 
    python app.py
    ```
 
-4. Open `http://localhost:10000/admin/login`, sign in with `ADMIN_USERNAME` (default `admin`), and upload a ZIP image collection.
+4. Open `http://localhost:10000/admin/login`, sign in with `ADMIN_USERNAME` (default `admin`) and the `ADMIN_PASSWORD` you set, then upload a ZIP of images.
 
 The app's built-in fallback credentials are `admin` / `admin123`, and its fallback session key is not secure. Never expose a locally run instance publicly without setting `SECRET_KEY` and `ADMIN_PASSWORD`. Use HTTPS and set `COOKIE_SECURE=1` in production.
 
